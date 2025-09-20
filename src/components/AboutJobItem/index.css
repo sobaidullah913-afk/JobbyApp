@@ -1,0 +1,209 @@
+.job-view {
+  background-color: #000;
+  padding: 40px;
+  flex-grow: 1;
+}
+
+.job-item {
+  color: #fff;
+  background-color: #272727;
+  list-style: none;
+  border-radius: 10px;
+  font-family: 'Roboto';
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.img-title {
+  display: flex;
+  flex-direction: row;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.title-rating {
+  margin-top: 0;
+}
+
+.company-logo {
+  width: 80px;
+  height: 80px;
+  margin-right: 10px;
+}
+
+.title-head {
+  color: #fff;
+  margin-top: 0;
+  margin-left: 5px;
+  margin-bottom: 15px;
+}
+
+.star-rating {
+  display: flex;
+  flex-direction: row;
+  margin-top: 0;
+}
+
+.star-icon {
+  color: #fbbf24;
+  font-size: 20px;
+  margin-left: 5px;
+}
+
+.rating-text {
+  color: #fff;
+  font-weight: bold;
+  margin-top: 0;
+  margin-left: 5px;
+}
+
+.location-package {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.location-job {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 40%;
+}
+
+.location-icon-contain {
+  display: flex;
+  flex-direction: row;
+}
+
+.location-icon {
+  color: #fff;
+  flex-direction: 20px;
+}
+
+.location {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.job-type {
+  margin-top: 0;
+}
+
+.package {
+  margin-top: 0;
+}
+
+.pack {
+  text-decoration: none;
+}
+
+.job-failure {
+  color: #fff;
+  text-align: center;
+  font-size: 'Roboto';
+}
+
+.job-details-loader {
+  display: flex;
+  height: 100vh;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-contain {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.failure-btn {
+  color: #fff;
+  background-color: #6366f1;
+  width: 100px;
+  border: 0;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ul-job {
+  display: flex;
+  list-style: none;
+  flex-direction: row;
+  flex-wrap: wrap;
+  font-weight: bold;
+  font-family: 'Roboto';
+  font-size: 25px;
+  padding: 0;
+}
+
+.li-job {
+  display: flex;
+  flex-direction: row;
+  width: 30%;
+  margin-bottom: 50px;
+}
+
+.company-life {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  font-family: 'Roboto';
+}
+
+.life-head-para {
+  width: 70%;
+}
+
+.similar-jobs-ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 0;
+}
+
+.description-visit {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.visit-anchor {
+  text-decoration: none;
+  margin-top: 30px;
+}
+
+.skill-img {
+  width: 100px;
+  height: 100px;
+  margin-right: 10px;
+}
+
+.similar-head {
+  color: #fff;
+}
+
+@media screen and (max-width: 767px) {
+  .job-view {
+    padding: 15px;
+  }
+}
+
+.similar-jobs-ul {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.company-life {
+  display: flex;
+  flex-direction: column;
+}
+
+.life-head-para {
+  width: 100%;
+}

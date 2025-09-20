@@ -1,0 +1,39 @@
+.notfound {
+  display: flex;
+  height: 90vh;
+  background-color: #000;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 90px;
+  padding-bottom: 40px;
+}
+
+.notfound-img {
+  width: 300px;
+}
+
+.not-hd {
+  color: #fff;
+  font-family: 'Roboto';
+  font-size: 34px;
+  font-weight: 700;
+  text-align: center;
+  padding-top: 15px;
+}
+
+.not-found-para {
+  color: #fff;
+  font-family: 'Roboto';
+  font-size: 16px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .not-hd {
+    font-size: 42px;
+  }
+  .not-found-para {
+    font-size: 18px;
+  }
+}

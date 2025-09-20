@@ -1,0 +1,255 @@
+.jobs-contain {
+  display: flex;
+  min-height: 90vh;
+  background-color: #000;
+  background-size: cover;
+  align-items: center;
+  flex-direction: column;
+}
+
+.jobs-content {
+  display: flex;
+  flex-direction: column;
+  width: 92%;
+  max-width: 1180px;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-content {
+    display: flex;
+    width: 92%;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 100px;
+  }
+}
+
+.loader-contain {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+@media screen and (min-width: 768px) {
+  .loader-contain {
+    width: 100%;
+  }
+}
+
+.jobs-error {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 48px;
+  padding-bottom: 64px;
+  flex-grow: 1;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-error {
+    width: 70%;
+    margin-top: 70px;
+    padding-bottom: 0px;
+  }
+}
+
+.jobs-failure-img {
+  width: 250px;
+  height: 200px;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-failure-img {
+    width: 400px;
+    height: 350px;
+  }
+}
+
+.jobs-head {
+  color: #fff;
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-head {
+    font-size: 30px;
+  }
+}
+
+.jobs-para {
+  color: #fff;
+  font-family: 'Roboto';
+  font-size: 12px;
+  width: 90%;
+  max-width: 388px;
+  margin-top: 0px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-para {
+    font-size: 16px;
+  }
+}
+
+.jobs-button {
+  color: #fff;
+  font-family: 'Roboto';
+  background-color: #4f46e5;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 5px;
+  padding: 8px 32px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.no-jobs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 48px;
+  padding-bottom: 64px;
+}
+
+@media screen and (min-width: 768px) {
+  .no-jobs {
+    width: 100%;
+    margin-left: 30px;
+    padding-bottom: 0;
+    margin-top: 0px;
+  }
+}
+
+.no-jobs-img {
+  width: 250px;
+  height: 180px;
+}
+
+@media screen and (min-width: 768px) {
+  .no-jobs-img {
+    width: 459px;
+    height: 315px;
+  }
+}
+
+.no-jobs-head {
+  color: #fff;
+  width: 90%;
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .no-jobs-head {
+    font-size: 42px;
+    margin-top: 32px;
+  }
+}
+
+.no-jobs-para {
+  color: #fff;
+  width: 90%;
+  font-family: 'Roboto';
+  font-size: 12px;
+  max-width: 288px;
+  line-height: 1.3;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .no-jobs-para {
+    width: 60%;
+    max-width: 466px;
+    font-size: 14px;
+    margin-top: 12px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .all-jobs {
+    width: 100%;
+  }
+}
+
+.jobs-list {
+  padding-left: 0;
+}
+
+.search-input {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .search-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 28px;
+    margin-left: 40px;
+    flex-grow: 1;
+  }
+}
+
+.search-contain {
+  display: flex;
+  align-self: flex-start;
+  background-color: transparent;
+  border-radius: 8px;
+  border: 1px solid #7e858e;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.search-desktop {
+  background-color: transparent;
+  width: 450px;
+  color: #fff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  padding-left: 16px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 16px;
+  flex-grow: 1;
+  outline: none;
+}
+
+.search-button {
+  background-color: #475569;
+  padding: 10px 20px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  margin: 0px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.search-icon {
+  color: #fff;
+  width: 15px;
+  height: 15px;
+}
+
+@media screen and (max-width: 768px) {
+  .search-contain {
+    display: none;
+  }
+}
